@@ -8,19 +8,18 @@ export type LinkItem = {
 export type Profile = {
   name: string;
   bio: string;
-  /** public/ 아래 이미지 경로. 비워 두면 이름 첫 글자로 표시합니다. */
+  /** public/ 아래 이미지 경로 또는 외부 이미지 URL. 비워 두면 이름 첫 글자로 표시합니다. */
   image?: string;
   links: LinkItem[];
 };
 
-// TODO: 보여주기용 더미 값입니다. 실제 정보로 교체하세요.
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile-placeholder.svg",
+  name: "백승호",
+  bio: "세무사 / AI에 관심이 많은",
+  image: "/profile.jpg",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com/" },
-    { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
-    { id: "blog", title: "블로그", url: "https://example.com/" },
+    { id: "github", title: "GitHub", url: "https://github.com/whitesh123" },
+    { id: "blog", title: "블로그", url: "https://blog.naver.com/sosikjar" },
+    { id: "email", title: "이메일", url: "mailto:computerbaek@daum.net" },
   ],
 };

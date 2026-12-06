@@ -17,8 +17,9 @@ export default function ProfileHeader({ name, bio, image }: Props) {
           height={96}
           className="h-24 w-24 rounded-full object-cover ring-2 ring-gray-200 dark:ring-gray-700"
           priority
-          // SVG는 Next.js 이미지 최적화 대상이 아니므로 그대로 사용
-          unoptimized={image.endsWith(".svg")}
+          // SVG·외부 URL 이미지는 Next.js 이미지 최적화 없이 그대로 사용
+          // (placehold.co는 확장자 없이 SVG를 반환함)
+          unoptimized={image.endsWith(".svg") || /^https?:\/\//.test(image)}
         />
       ) : (
         <div
